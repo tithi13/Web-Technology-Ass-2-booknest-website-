@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | BookNest</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="index.html">BookNest</a>
+<nav><a href="index.html">Home</a><a href="books.html">Books</a><a href="index.html#about">About</a><a href="register.html">Register</a><a href="contact.html">Contact</a><a href="frames.html">Frames</a></nav>
+<form class="search" action="books.html"><input type="search" name="q" placeholder="Search books" aria-label="Search books"><button>Search</button></form>
+</div></header>
+<main class="wrap"><h1>Create your account</h1><form class="panel" action="#">
+<label for="n">Full name</label><input id="n" name="name" required>
+<label for="e">Email</label><input id="e" type="email" name="email" required>
+<label for="p">Password</label><input id="p" type="password" name="password" minlength="6" required>
+<label for="d">Date of birth</label><input id="d" type="date" name="dob">
+<fieldset><legend>Gender</legend><input type="radio" name="g"> Female <input type="radio" name="g"> Male <input type="radio" name="g"> Other</fieldset>
+<fieldset><legend>Interests</legend><input type="checkbox"> Romance <input type="checkbox"> Mystery <input type="checkbox"> Horror</fieldset>
+<label for="c">City</label><select id="c"><option>Pune</option><option>Mumbai</option><option>Nashik</option><option>Other</option></select>
+<button>Register</button> <button type="reset">Clear</button></form></main>
+<footer><div class="wrap">
+<h3>BookNest</h3>
+<p><a href="books.html">Books</a> <a href="register.html">Register</a> <a href="contact.html">Contact</a></p>
+<p class="social"><a href="https://www.facebook.com" title="Facebook">f</a><a href="https://www.instagram.com" title="Instagram">ig</a><a href="https://x.com" title="X">X</a></p>
+<p>&copy; 2026 BookNest</p>
+</div></footer>
+</body>
+</html>
