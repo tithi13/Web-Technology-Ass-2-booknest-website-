@@ -4,10 +4,6 @@ A responsive, frontend-only online bookstore website built with HTML5 and CSS3 a
 
 No JavaScript, frameworks or backend are used. Forms and search do not send data anywhere yet.
 
-Screenshots
-
-Add screenshots of your home page and books page here.
-
 Features
 Navigation bar with logo, links and search box
 Hero banner, category cards and featured books with prices in INR
